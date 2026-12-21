@@ -1,6 +1,6 @@
 # Credit Scorecard with Model Validation
 
-Predicting which borrowers will become seriously delinquent within two years, and validating the model the way a bank's credit risk team would.
+Predicting which borrowers will become seriously delinquent within two years, and validating the model with standard credit-risk checks.
 
 ## Why this project
 
