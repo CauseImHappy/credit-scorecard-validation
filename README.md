@@ -2,9 +2,6 @@
 
 Predicting which borrowers will become seriously delinquent within two years, and validating the model the way a bank's credit risk team would.
 
-> **Status:** Complete, Dec 2026
-> **Author:** Lua Xuan Zi (Lea) · [LinkedIn](https://www.linkedin.com/in/luaxuanzi) · [GitHub](https://github.com/CauseImHappy)
-
 ## Why this project
 
 Banks lend money every day and need to know who is likely to repay. A credit scorecard turns a borrower's history into a probability of default, which drives approval decisions, credit limits, pricing and capital. This project builds that model end to end and focuses on what a bank actually checks before trusting it: discrimination, calibration, stability, explainability and fairness.
